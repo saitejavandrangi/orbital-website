@@ -1,0 +1,6 @@
+Total of 5 defects found in the application
+1.enter button
+2.navigation failure
+3.design difference
+4.add button functionality failure
+5.deletion not happening
